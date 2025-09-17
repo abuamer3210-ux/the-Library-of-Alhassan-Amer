@@ -1,0 +1,64 @@
+body{
+      direction: rtl;
+      text-align: right;
+
+       font-size: large;
+        display: block;
+        /* flex-wrap: wrap; */
+        
+}
+
+
+
+
+
+img{
+    border: groove 10px;
+    margin: 0% 40%;
+}
+
+iframe{
+
+  width: 80%;
+    height: 700px;
+    margin: 10% 10% 10% 10%;
+}
+
+footer {
+
+  backdrop-filter: blur(16px);
+  background-color: rgba(232, 227, 227, 0.514);
+    color: rgb(0, 0, 0);
+    text-align: right;
+  
+  list-style: none;
+  padding: 20px;
+
+  display: flex;
+  
+  flex-wrap: wrap;
+  flex-direction: column;
+
+
+}
+footer ul{
+    list-style: none;
+
+
+}
+ a{
+
+  color: black;
+}
+ a:link{
+    color: rgb(0, 0, 0);
+    text-decoration-line: none; 
+    
+    
+}
+
+a:hover{
+ color: rgb(255, 247, 0);
+
+
+} 

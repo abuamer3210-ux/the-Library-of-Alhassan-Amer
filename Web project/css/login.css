@@ -1,0 +1,47 @@
+
+body{
+     
+      direction: center;
+      text-align: center;
+         direction: center;
+       font-size: xx-large;
+       flex-direction: row;
+        flex-wrap: wrap;
+        padding: 0% 30%;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+div {
+    width: 300px;
+}
+.a {
+ width: 300px;
+    
+  /* padding:20px; */
+
+}
+
+
+
+form{
+        background-color: rgb(174, 180, 178);
+       
+        /* width: 300px; */
+ 
+        border-radius: 10px;
+        padding:20px
+
+
+    /* justify-content : center; */
+
+
+
+
+}
+
+input{
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
